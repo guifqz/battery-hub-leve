@@ -1,6 +1,6 @@
 # Battery Hub Leve
 
-Bateria do mouse e do fone na bandeja do Windows. É o [Battery Hub](https://github.com/battery-hub/battery-hub) com a
+Bateria do mouse e do fone na barra de tarefas do Windows. É o [Battery Hub](https://github.com/battery-hub/battery-hub) com a
 tela original e o resto passado de Electron para Rust: parado, usa menos de 5 MB de memória.
 
 Versão pessoal, não oficial, sem ligação com os autores do Battery Hub. Aqui ficam só as versões publicadas.
@@ -14,12 +14,13 @@ o Battery Hub original.
 2. Ponha numa pasta sua, onde ele vai ficar, e abra. Não pede administrador.
 3. Para ele abrir com o Windows, ligue a opção em Settings.
 
-## Na bandeja
+## Na barra de tarefas
 
-Cada aparelho tem um desenho com a bateria embaixo. No mouse, a cor da bateria mostra o perfil ativo: vermelha é o
-perfil 1 (Factory Config) e verde é o perfil 2.
+O fone e o mouse aparecem ao lado da setinha, cada um com a porcentagem. No mouse, a linha embaixo mostra o perfil ativo:
+vermelha é o perfil 1 (Factory Config) e verde é o perfil 2. Número vermelho é bateria com 20% ou menos.
 
-Um clique mostra as baterias, dois cliques abrem a janela e o botão direito abre o menu.
+Um clique mostra as baterias, dois cliques abrem a janela e o botão direito abre o menu. Em Settings dá para trocar por
+ícones na bandeja.
 
 ## Atualização
 
