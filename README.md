@@ -11,8 +11,13 @@ o Battery Hub original.
 ## Instalar
 
 1. Baixe o [BatteryHubLeve.exe](https://github.com/guifqz/battery-hub-leve/releases/latest/download/BatteryHubLeve.exe).
-2. Ponha numa pasta sua, onde ele vai ficar, e abra. Não pede administrador.
-3. Para ele abrir com o Windows, ligue a opção em Settings.
+2. Abra e responda **Sim** à pergunta de instalar. Não pede administrador.
+
+Ele vai para `%LOCALAPPDATA%\Programs\BatteryHubLeve`, ganha um atalho no menu Iniciar e abre com o Windows (dá para desligar em
+Settings). Respondendo **Não**, roda sem instalar.
+
+Para desinstalar: Configurações > Aplicativos > Aplicativos instalados > Battery Hub Leve. Ele pergunta se apaga os ajustes e o
+histórico.
 
 ## Na barra de tarefas
 
